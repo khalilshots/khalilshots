@@ -54,6 +54,8 @@ Two teams of AI agents work through the market. A Discovery team filters on pric
 
 DOI: [10.1145/3631908.3631910](https://doi.org/10.1145/3631908.3631910)
 
+**[Try the live demo](https://khalilshots.github.io/Large-Matrix-Multiplication-Algorithms/)**
+
 `Python` `Parallel Computing` `NumPy` `scikit-learn` `ACM Published`
 
 ---
