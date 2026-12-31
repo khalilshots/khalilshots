@@ -8,7 +8,7 @@
 
 </div>
 
-I build full stack apps in Python and JavaScript, and AI agent systems directly on model SDKs. I currently work in Node.js, Express, PostgreSQL and Angular at SkillStorm, and I'm doing my master's in computer science at Georgia Tech.
+I build full stack apps in Python and JavaScript, and AI agent systems directly on model SDKs. I'm in SkillStorm's Deloitte program, working in Node.js, Express, PostgreSQL, Angular and AWS, and I'm doing my master's in computer science at Georgia Tech.
 
 ## Tech stack
 
