@@ -8,7 +8,7 @@
 
 </div>
 
-I build full-stack apps in Python and JavaScript, and agent systems directly on model SDKs. Right now I'm working with Node.js, Express and Angular at SkillStorm, and I start my master's in computer science at Georgia Tech in January 2027.
+I build full-stack apps in Python and JavaScript, and agent systems directly on model SDKs. Right now I'm working with Node.js, Express and Angular at SkillStorm, and doing my master's in computer science at Georgia Tech.
 
 ## Projects
 
