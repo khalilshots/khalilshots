@@ -1,71 +1,30 @@
 <div align="center">
 
-# Khalil Mouhah - Software Engineer
+# Khalil Mouhah
 
-**Backend · Full-Stack · QA Automation · Systems & Compilers**
+**Software engineer and published researcher · Boston, MA**
 
-[📧 Email](mailto:kmouhah1@gmail.com) · [💼 LinkedIn](https://www.linkedin.com/in/khalil-mouhah/) · [🌐 nextgame.me](https://nextgame.me)
+[Website](https://www.khalilmouhah.me) · [Resume](https://www.khalilmouhah.me/files/Khalil_Mouhah_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/khalil-mouhah/) · [Email](mailto:kmouhah1@gmail.com)
 
 </div>
 
----
+I build full-stack apps in Python and JavaScript, and agent systems directly on model SDKs. Right now I'm working with Node.js, Express and Angular at SkillStorm, and I start my master's in computer science at Georgia Tech in January 2027.
 
-I build and ship real products. My work spans backend APIs, full-stack web apps, test automation frameworks, published research, and compiler design — with everything deployed and documented end-to-end.
+## Projects
 
----
+| Project | What it is | Built with |
+|---|---|---|
+| [**NextGame**](https://github.com/khalilshots/NextGame) · [live](https://nextgame.me) | Find pickup basketball: courts on a map, check-ins, Google sign-in, admin-approved new courts | FastAPI, PostgreSQL, React, Mapbox GL |
+| [**Stock Radar**](https://github.com/khalilshots/stockRadar) · [demo](https://khalilshots.github.io/stockRadar/) | Multi-agent stock screener that shows why every ticker was kept or dropped | Python, FastAPI, LiteLLM, Ollama, React |
+| **Work Order Hub** (private) | Property maintenance system: cleans a messy 536-record export into PostgreSQL, with a REST API and a status dashboard | Node.js, Express, PostgreSQL, Angular |
+| [**Large Matrix Multiplication**](https://github.com/khalilshots/Large-Matrix-Multiplication-Algorithms) · [demo](https://khalilshots.github.io/Large-Matrix-Multiplication-Algorithms/) | Parallel Strassen's algorithm, published at ACM ICACS 2023. 4.6x speedup at 1000×1000 on 6 cores. [Paper](https://doi.org/10.1145/3631908.3631910) | Python, scikit-learn |
+| [**FX Deals Importer**](https://github.com/khalilshots/fx-pipeline) | Validates and deduplicates FX deals; a bad row never rolls back the good ones | Java, Spring Boot, PostgreSQL, Docker, k6 |
+| [**Flower Language Translator**](https://github.com/khalilshots/FlowerLanguageTranslator) · [demo](https://khalilshots.github.io/FlowerLanguageTranslator/) | A small programming language with a hand-built lexer, parser and C interpreter | Python, C |
+| [**Playwright Test Suite**](https://github.com/khalilshots/QA_techEval) | Data-driven UI tests with the Page Object Model, run in CI on every push | Playwright, JavaScript, GitHub Actions |
 
-##  Tech Stack
+## Stack
 
-**Backend** · Python · FastAPI · SQLAlchemy · Java · Spring Boot · PostgreSQL · JWT · Google OAuth  
-**Frontend** · React 19 · Vite · Tailwind CSS · Mapbox GL · shadcn/ui · React Router  
-**Testing & QA** · Playwright · REST Assured · JUnit 5 · Mockito · k6 · GitHub Actions CI  
-**Infrastructure** · Docker · Docker Compose · Railway · Vercel · Nixpacks · Maven  
-**CS & Research** · Compilers · Lexers · Parsers · AST/CST · Parallel Computing · ML (scikit-learn)
-
----
-
-##  Featured Projects
-
-### [NextGame](https://nextgame.me) — Live Basketball Court Platform
-Full-stack mobile-first web app for finding pickup basketball games. Users check in to courts in real time, submit new courts (admin-moderated), and sign in with Google OAuth or local accounts.
-
-**Live at [nextgame.me](https://nextgame.me)**
-
-`FastAPI` `SQLAlchemy` `PostgreSQL` `React 19` `Mapbox GL` `JWT` `Google OAuth` `Railway` `Vercel`
-
----
-
-### [Large Matrix Multiplication Algorithms: Analysis and Comparison](https://github.com/khalilshots/parallel-strassens-matrix) — ACM Published Research
-**Peer-reviewed & published at ACM ICACS 2023, Larissa, Greece.** Parallelizes Strassen's O(n^2.807) algorithm across CPU cores using Python's `ThreadPoolExecutor`, achieving up to **4.6× speedup** on real hardware (measured: 1.19s → 0.26s on 1000×1000 matrices). Includes full benchmark data across 4 matrix sizes and 12 core counts, plus a follow-up ML layer (Random Forest, Gradient Boosting, Linear Regression) predicting runtime from matrix size and core count.
-
-DOI: [10.1145/3631908.3631910](https://doi.org/10.1145/3631908.3631910)
-
-`Python` `Parallel Computing` `NumPy` `scikit-learn` `ACM Published`
-
----
-
-### [QA Tech Eval](https://github.com/khalilshots/loopQA_techEval) — Playwright Automation Framework
-Production-style QA framework built for a real technical evaluation. Implements Page Object Model, data-driven test generation from JSON (zero code changes to add new scenarios), reusable login helpers, multi-browser support (Chromium, Firefox, WebKit), and full CI/CD via GitHub Actions with HTML report upload on every push.
-
-`Playwright` `JavaScript` `Page Object Model` `Data-Driven Testing` `GitHub Actions`
-
----
-
-### [FX Deals Importer](https://github.com/khalilshots/sdet-assignment-fx-deals) — Java Spring Boot Microservice
-Production-grade REST microservice for importing FX currency deal records. Features per-record validation, idempotent deduplication, partial batch success, 100% instruction coverage enforced via JaCoCo, REST Assured integration tests, Mockito unit tests, multi-stage Docker build, and k6 performance tests (95th percentile < 500ms SLA).
-
-`Java 17` `Spring Boot` `PostgreSQL` `JUnit 5` `Mockito` `REST Assured` `JaCoCo` `Docker` `k6`
-
----
-
-### [Flower Language Translator](https://github.com/khalilshots/FlowerLanguageTranslator) — Custom Language & Compiler
-Designed and implemented a domain-specific programming language for grid-based agent navigation (Languages & Compilers course). Built a full pipeline: regex-based lexer, recursive-descent parser producing both CST and AST, and a C interpreter executing machine code with a symbol table, label table, and full opcode set.
-
-`Python` `C` `Compilers` `Lexer` `Parser` `AST/CST` `Domain-Specific Language`
-
----
-
-##  Let's connect
-
-Open to backend/full-stack engineering roles, QA/automation positions, internships, and graduate program collaborations.  
-Reach out via [LinkedIn](https://linkedin.com/in/khalilshots) or [email](mailto:kmouhah1@gmail.com).
+**Languages** · Python, JavaScript, TypeScript, Java, C, SQL  
+**Backend** · FastAPI, Django, Node.js, Express, Spring Boot, PostgreSQL, Redis  
+**Frontend** · React, Angular, Tailwind CSS  
+**Testing and infra** · Playwright, JUnit, k6, Docker, GitHub Actions, Vercel, Railway
