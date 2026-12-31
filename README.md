@@ -22,7 +22,7 @@ I'm a full stack developer at SkillStorm, contracted to **Deloitte**, and I'm do
 **Backend** · Node.js · Express · FastAPI · Django · Spring Boot · SQLAlchemy · Celery · JWT · Google OAuth  
 **Frontend** · Angular · React 19 · RxJS · Angular Material · Tailwind CSS · Vite · Mapbox GL · shadcn/ui  
 **Databases** · PostgreSQL · Oracle SQL · MongoDB · Redis  
-**AI & Agents** · LiteLLM · Ollama · Claude API · scikit&#8209;learn  
+**AI & Agents** · LiteLLM · Ollama · Claude API · scikit-learn  
 **Testing & QA** · Playwright · REST Assured · JUnit 5 · Mockito · Selenium · k6 · GitHub Actions CI  
 **Cloud & Infrastructure** · AWS · Docker · Docker Compose · Railway · Vercel · Maven  
 **CS & Research** · Compilers · Lexers · Parsers · AST/CST · Parallel Computing · Machine Learning
